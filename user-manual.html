@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BlueECO User Manual - guide to logging in, calculating your carbon footprint, tracking progress, and using app features.">
+  <title>BlueECO User Manual</title>
+  <style>
+    :root {
+      --navy: #17365d;
+      --blue: #2563eb;
+      --blue-light: #eff6ff;
+      --green: #16845b;
+      --text: #243244;
+      --muted: #5b6777;
+      --line: #dbe3ec;
+      --surface: #f7f9fc;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--surface);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.65;
+    }
+    .page {
+      max-width: 900px;
+      margin: 36px auto;
+      padding: 0 22px;
+    }
+    header {
+      background: #17365d;
+      color: white;
+      padding: 38px 34px;
+      border-radius: 16px;
+      margin-bottom: 24px;
+    }
+    header h1 { margin: 0 0 8px; font-size: 2.15rem; }
+    header p { margin: 0; opacity: .94; }
+    nav, main section {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 24px 28px;
+      margin-bottom: 18px;
+    }
+    nav h2, section h2 {
+      color: var(--navy);
+      margin-top: 0;
+    }
+    nav ol { margin-bottom: 0; padding-left: 22px; columns: 2; }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    h3 { color: var(--navy); margin-bottom: 6px; }
+    p { margin-top: 8px; }
+    li { margin: 5px 0; }
+    .note {
+      background: var(--blue-light);
+      border-left: 4px solid var(--blue);
+      border-radius: 6px;
+      padding: 12px 16px;
+      margin: 14px 0;
+    }
+    .warning {
+      background: #fff8e8;
+      border-left: 4px solid #d99a18;
+      border-radius: 6px;
+      padding: 12px 16px;
+      margin: 14px 0;
+    }
+    .steps { padding-left: 22px; }
+    footer {
+      color: var(--muted);
+      text-align: center;
+      font-size: .9rem;
+      padding: 12px 0 28px;
+    }
+    @media (max-width: 620px) {
+      .page { margin: 16px auto; padding: 0 12px; }
+      header { padding: 28px 22px; }
+      header h1 { font-size: 1.75rem; }
+      nav, main section { padding: 20px; }
+      nav ol { columns: 1; }
+    }
+    @media print {
+      body { background: white; }
+      .page { margin: 0 auto; max-width: none; }
+      header, nav, main section { break-inside: avoid; box-shadow: none; }
+      a { color: inherit; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>BlueECO User Manual</h1>
+      <p>A practical guide to using BlueECO to calculate and monitor your carbon footprint.</p>
+    </header>
+
+    <nav aria-label="Table of contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#getting-started">Getting Started</a></li>
+        <li><a href="#home">Home Screen</a></li>
+        <li><a href="#footprint">Calculate Your Carbon Footprint</a></li>
+        <li><a href="#results">Review and Save Results</a></li>
+        <li><a href="#progress">Progress Track</a></li>
+        <li><a href="#challenges">Weekly Challenge</a></li>
+        <li><a href="#tips">Daily Tip</a></li>
+        <li><a href="#chatbot">Chatbot</a></li>
+        <li><a href="#privacy">Privacy and Account Deletion</a></li>
+        <li><a href="#troubleshooting">Troubleshooting</a></li>
+      </ol>
+    </nav>
+
+    <main>
+      <section id="getting-started">
+        <h2>1. Getting Started</h2>
+        <p>BlueECO uses email verification to sign in. You do not need to create or remember a password.</p>
+        <ol class="steps">
+          <li>Open BlueECO.</li>
+          <li>Enter your email address on the login screen.</li>
+          <li>Tap <strong>Send code</strong>.</li>
+          <li>Check your email for the four-digit verification code.</li>
+          <li>Enter the code in BlueECO and tap <strong>Log in</strong>.</li>
+        </ol>
+        <div class="note">
+          <strong>Verification code:</strong> The code is time-limited. If it expires, return to the email step and request a new code.
+        </div>
+        <p>The login screen also provides links to the BlueECO Privacy Policy and User Manual.</p>
+      </section>
+
+      <section id="home">
+        <h2>2. Home Screen</h2>
+        <p>The Home screen is the main navigation area of BlueECO. From here, you can access the application's available features:</p>
+        <ul>
+          <li>Calculate your carbon footprint.</li>
+          <li>Review your saved calculations and monthly progress.</li>
+          <li>Open the weekly sustainability challenge.</li>
+          <li>View the daily environmental tip.</li>
+          <li>Open the chatbot for assistance with using BlueECO.</li>
+          <li>Access privacy and account-related options where available in the app menu.</li>
+        </ul>
+      </section>
+
+      <section id="footprint">
+        <h2>3. Calculate Your Carbon Footprint</h2>
+        <p>Use the carbon footprint calculator to enter information about selected everyday activities. BlueECO currently covers these categories:</p>
+        <ul>
+          <li><strong>Energy consumption:</strong> Enter the requested information about electricity or other energy use.</li>
+          <li><strong>Heating:</strong> Provide the heating-related information requested by the form.</li>
+          <li><strong>Transportation:</strong> Enter details about your transportation activities.</li>
+          <li><strong>Travel:</strong> Provide the requested information about your travel activities, including air travel where applicable.</li>
+        </ul>
+        <ol class="steps">
+          <li>Open the carbon footprint calculation screen.</li>
+          <li>Complete the available fields in each category.</li>
+          <li>Check that the values and units you entered are correct.</li>
+          <li>Follow the on-screen instructions to calculate your result.</li>
+        </ol>
+        <div class="note">
+          <strong>Entering values:</strong> Tap a field and enter the requested value. If the keyboard covers a field, scroll the form to bring the active field into view.
+        </div>
+        <p>The calculator focuses on the categories listed above. Lifestyle and general consumption habits are not currently included as separate calculation categories.</p>
+      </section>
+
+      <section id="results">
+        <h2>4. Review and Save Results</h2>
+        <p>After the calculation is complete, review the result displayed by the app. Check the information you entered if a result does not look as expected.</p>
+        <p>Use the available save option to store a calculation. Saved calculations can be used by BlueECO to show your progress over time.</p>
+      </section>
+
+      <section id="progress">
+        <h2>5. Progress Track</h2>
+        <p>Progress Track helps you review your saved carbon footprint calculations and monitor your monthly progress.</p>
+        <ul>
+          <li>Open <strong>Progress Track</strong> from the Home screen or app navigation.</li>
+          <li>Review the available monthly information and visual summaries.</li>
+          <li>Save new calculations regularly to build a more useful record of your progress.</li>
+        </ul>
+        <p>The information shown depends on the calculations saved to your account.</p>
+      </section>
+
+      <section id="challenges">
+        <h2>6. Weekly Challenge</h2>
+        <p>Weekly Challenge presents sustainability-related activities intended to encourage environmentally conscious habits.</p>
+        <ol class="steps">
+          <li>Open <strong>Weekly Challenge</strong>.</li>
+          <li>Read the current challenge and its instructions.</li>
+          <li>Follow the suggested activity during the week.</li>
+          <li>Use the completion controls available in the app, if provided.</li>
+        </ol>
+      </section>
+
+      <section id="tips">
+        <h2>7. Daily Tip</h2>
+        <p>Daily Tip provides a short environmental tip or suggestion. Open the feature from the Home screen to read the available tip and consider how it may be applied in everyday life.</p>
+      </section>
+
+      <section id="chatbot">
+        <h2>8. Chatbot</h2>
+        <p>The integrated chatbot can help with questions about using BlueECO, including:</p>
+        <ul>
+          <li>Carbon footprint calculations and the information requested by the app.</li>
+          <li>Progress Track and saved calculations.</li>
+          <li>Weekly Challenge and Daily Tip.</li>
+          <li>Login and verification-code issues.</li>
+          <li>General navigation and available app features.</li>
+        </ul>
+        <p>To use it, open the chatbot, enter your question, and send it. If a response is not helpful or appears incorrect, use the in-app report option when available.</p>
+        <div class="note">
+          The chatbot is intended to assist with using the BlueECO application. It should not be treated as a substitute for professional environmental, legal, medical, or other expert advice.
+        </div>
+      </section>
+
+      <section id="privacy">
+        <h2>9. Privacy and Account Deletion</h2>
+        <h3>Privacy Policy</h3>
+        <p>Open the <strong>Privacy Policy</strong> link in the app to review information about the data BlueECO collects and how it is used.</p>
+
+        <h3>Requesting Account Deletion</h3>
+        <ol class="steps">
+          <li>Open the <strong>Account &amp; Data Deletion</strong> screen from the app.</li>
+          <li>Review the information provided about the deletion request.</li>
+          <li>Submit the request using the in-app option.</li>
+          <li>After submission, the request is marked as <strong>PENDING</strong>. The app displays a request ID and a seven-day cancellation period.</li>
+        </ol>
+        <p>You can cancel a pending request during the seven-day period using the cancellation option shown in the app. If you cancel it, the request status returns to <strong>none</strong>.</p>
+        <div class="warning">
+          <strong>Important:</strong> Account deletion is not automatic when the seven-day period ends. After the cancellation period, the request is subject to manual processing.
+        </div>
+        <p>For questions about privacy or account deletion, contact <a href="mailto:blueeco.contact@gmail.com">blueeco.contact@gmail.com</a>.</p>
+      </section>
+
+      <section id="troubleshooting">
+        <h2>10. Troubleshooting</h2>
+        <h3>The verification code does not arrive</h3>
+        <ul>
+          <li>Check that the email address was entered correctly.</li>
+          <li>Check your spam or junk folder.</li>
+          <li>Wait briefly before requesting another code.</li>
+          <li>Make sure you enter the latest code you received.</li>
+        </ul>
+
+        <h3>The first login takes longer than expected</h3>
+        <p>BlueECO currently uses the free hosting plan of Render. When the server has been inactive, it may enter a sleep state. The first login request after this period may take approximately 40–45 seconds while the server wakes up.</p>
+        <div class="note">
+          Please wait for the server to respond and keep the app open during the first login attempt. Subsequent requests may respond faster once the server is active.
+        </div>
+
+        <h3>The app does not respond or displays an error</h3>
+        <ul>
+          <li>Check that your device has an active internet connection.</li>
+          <li>Wait briefly and try again.</li>
+          <li>Confirm that the information entered in the form is valid.</li>
+          <li>If the problem continues, contact <a href="mailto:blueeco.contact@gmail.com">blueeco.contact@gmail.com</a> and include a description of the issue.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>BlueECO User Manual · For support: <a href="mailto:blueeco.contact@gmail.com">blueeco.contact@gmail.com</a></p>
+    </footer>
+  </div>
+</body>
+</html>
